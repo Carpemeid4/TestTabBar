@@ -1,0 +1,24 @@
+{
+  "originHash" : "e38ea625b24ad085597ce90927d2b36347b4ed069ffd967c2674715053d46cc1",
+  "pins" : [
+    {
+      "identity" : "chat-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/cometchat/chat-sdk-ios.git",
+      "state" : {
+        "revision" : "ae646b0fd892bc383c00db65d49034764ba64368",
+        "version" : "4.0.67"
+      }
+    },
+    {
+      "identity" : "cometchat-uikit-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/cometchat/cometchat-uikit-ios",
+      "state" : {
+        "revision" : "7ef73cea58a8cb6a464c2e0324bc417feb47ffcd",
+        "version" : "5.0.8"
+      }
+    }
+  ],
+  "version" : 3
+}
